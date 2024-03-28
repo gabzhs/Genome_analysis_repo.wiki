@@ -18,7 +18,7 @@ The purpose of this project is to understand the effect of certain bacterioplank
 
 I will try to have the analyses done by early May at the latest. Expected bottlenecks are metagenome assembly and phylogenetic placement due to long processing times.
 
-The raw data takes up a total of around 8 Gb and consists of DNA and RNA sequences generated with Illumina in fasta format. Trimming will generate higher quality sequences in the same format. 
+The raw data takes up a total of around 8 Gb and consists of DNA and RNA sequences generated with Illumina in fastQ format. Trimming will generate higher quality sequences in the same format. 
 
 
 I will organize the data by processing step, run, and origin data. With folders for the different steps in the process, each containing subfolders for the different datasets. These folders may have subfolders if multiple runs are needed, which they probably will.
