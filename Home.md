@@ -17,3 +17,8 @@ The purpose of this project is to understand the effect of certain bacterioplank
 |Differential expression|Deseq2|Unknown, probably a few minutes||
 
 Expected bottlenecks are metagenome assembly and phylogenetic placement due to long processing times.
+
+The raw data takes up a total of around 8 Gb of storage. 
+
+
+I will organize the data by processing step, run, and origin data. With folders for the different steps in the process, each containing subfolders for the different datasets. These folders may have subfolders if multiple runs are needed, which they probably will.
