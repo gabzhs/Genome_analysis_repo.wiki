@@ -5,8 +5,8 @@ The purpose of this project is to understand the effect of certain bacterioplank
 
 |Step|Software|Expected time|Planned deadline|
 |-------------|-------------|-------------|-------------|
-|Quality check|FastQC|15 min|28/3|
-|Trimming|Trimmomatic|||
+|Quality check|FastQC|15 min|28/3 (?)|
+|Trimming|Trimmomatic|3 hours||
 |Quality check|FastQC|15 min||
 |Assemble metagenome|Megahit|6 hours||
 |Perform binning|Metabat|<30 min||
@@ -14,11 +14,11 @@ The purpose of this project is to understand the effect of certain bacterioplank
 |Evaluate binning|CheckM|2 hours||
 |Phylogenetic placement|PhyloPhlan|6 hours||
 |Functional annotation|Prokka|1 hour||
-|Differential expression|Deseq2|Unknown, probably a few minutes||
+|Differential expression|Deseq2|Unknown, probably a few minutes|Early May (5/5?)|
 
-Expected bottlenecks are metagenome assembly and phylogenetic placement due to long processing times.
+I will try to have the analyses done by early May at the latest. Expected bottlenecks are metagenome assembly and phylogenetic placement due to long processing times.
 
-The raw data takes up a total of around 8 Gb of storage. 
+The raw data takes up a total of around 8 Gb and consists of DNA and RNA sequences generated with Illumina in fasta format. Trimming will generate higher quality sequences in the same format. 
 
 
 I will organize the data by processing step, run, and origin data. With folders for the different steps in the process, each containing subfolders for the different datasets. These folders may have subfolders if multiple runs are needed, which they probably will.
