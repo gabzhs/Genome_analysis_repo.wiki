@@ -5,16 +5,16 @@ The purpose of this project is to understand the effect of certain bacterioplank
 
 |Step|Software|Expected time|Planned deadline|Output|
 |-------------|-------------|-------------|-------------|-------------|
-|Quality check|FastQC|15 min|28/3 (?)|Information about data quality, showing what aspects are problematic|
-|Trimming|Trimmomatic|3 hours|||
-|Quality check|FastQC|15 min|||
-|Assemble metagenome|Megahit|6 hours|||
-|Perform binning|Metabat|<30 min|||
-|Evaluate assembly|QUAST|45 min|||
-|Evaluate binning|CheckM|2 hours|||
-|Phylogenetic placement|PhyloPhlan|6 hours|||
-|Functional annotation|Prokka|1 hour|||
-|Differential expression|HTseq|Unknown|Early May (3/5?)||
+|Quality check|FastQC|15 min|28/3 (?)|Information about data quality, showing what aspects are problematic.|
+|Trimming|Trimmomatic|3 hours||Sequence data with adapters, and potentially other problematic elements, removed.|
+|Quality check|FastQC|15 min||Information about data quality, showing what aspects are problematic.|
+|Assemble metagenome|Megahit|6 hours||Metagenome generated from both locations or one metagenome for each location.|
+|Perform binning|Metabat|<30 min||Genome bins from both locations.|
+|Evaluate assembly|QUAST|45 min||Assessment of assembly quality.|
+|Evaluate binning|CheckM|2 hours||Quality assessment of bins.|
+|Phylogenetic placement|PhyloPhlan|6 hours||Predicted phylogenetic trees.|
+|Functional annotation|Prokka|1 hour||Predicted functions of predicted genes.|
+|Differential expression|HTseq|Unknown|Early May (3/5?)|Read counts of different predicted genetic elements.|
 
 I will try to have the analyses done by early May at the latest. Expected bottlenecks are metagenome assembly and phylogenetic placement due to long processing times.
 
