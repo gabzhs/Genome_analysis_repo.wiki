@@ -14,7 +14,7 @@ The purpose of this project is to understand the effect of certain bacterioplank
 |Evaluate binning|CheckM|2 hours|||
 |Phylogenetic placement|PhyloPhlan|6 hours|||
 |Functional annotation|Prokka|1 hour|||
-|Differential expression|HTseq|Unknown|Early May (3/5?)|
+|Differential expression|HTseq|Unknown|Early May (3/5?)|test
 
 I will try to have the analyses done by early May at the latest. Expected bottlenecks are metagenome assembly and phylogenetic placement due to long processing times.
 
