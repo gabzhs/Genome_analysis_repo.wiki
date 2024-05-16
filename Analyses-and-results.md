@@ -12,3 +12,4 @@ I trimmed the RNA using the program trimmomatic and these settings: ILLUMINACLIP
 I used the program megahit to assemble the metagenome and these settings: --kmin-1pass --k-min 59 --k-max 99 --k-step 10. --kmin-1pass reduces memory usage to avoid crashing. The other settings determine the kmer size.
 
 ### Assembly evaluation
+The assembly evaluation, which I performed with metaquast, showed
