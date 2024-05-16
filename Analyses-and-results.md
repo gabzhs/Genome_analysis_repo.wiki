@@ -1,3 +1,2 @@
-## Analyses
 ### Quality check
-I performed the quality check using the program FastQC. I ran the
+I performed the quality check using the program FastQC. I ran the program on all sequences, with separate scripts for DNA and RNA. All RNA sequences were of poor quality and needed to be 
