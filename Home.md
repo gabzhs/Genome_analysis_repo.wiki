@@ -22,6 +22,3 @@ The raw data takes up a total of around 8 Gb and consists of DNA and RNA sequenc
 
 
 I will organize the data by processing step, run, and origin data. With folders for the different steps in the process, each containing subfolders for the different datasets. These folders may have subfolders if multiple runs are needed, which they probably will.
-
-#Analyses:
-Quality check
