@@ -18,4 +18,6 @@ The assembly evaluation, which I performed with metaquast, showed that most cont
 I made bins from the final contigs of the assembly using the program metabat. This groups the reads together by alignment in predicted groups. I used standard settings.
 
 ### Binning evaluation
-I evaluated the binns using the program checkM
+I evaluated the bins using the program checkM. To select which bins were of high enough quality to continue with, I used a standard for medium quality bins of completeness ≥ 50% and contamination ≤ 10%. This gave a list of 11 bins predicted to be bacterial and 1 predicted to be archaeal. Of these 12 bins, 3 of the best where selected to continue further analysis.
+
+### Phylogenetic placement
