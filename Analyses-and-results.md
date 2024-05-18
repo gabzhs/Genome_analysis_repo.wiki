@@ -12,4 +12,7 @@ I trimmed the RNA using the program trimmomatic and these settings: ILLUMINACLIP
 I used the program megahit to assemble the metagenome and these settings: --kmin-1pass --k-min 59 --k-max 99 --k-step 10. --kmin-1pass reduces memory usage to avoid crashing. The other settings determine the kmer size.
 
 ### Assembly evaluation
-The assembly evaluation, which I performed with metaquast, showed
+The assembly evaluation, which I performed with metaquast, showed that most contigs could not be aligned to a reference genome. The amount of the reference genomes that was aligned to contigs was around 0.153%. There was also an N50 value of 1362 bp. The low quality of these measurements is somewhat discouraging. Considering the limits of the data and the scope of the project, however, this is not entirely unexpected, and further steps will need to account for this.
+
+### Binning
+I made bins from the final contigs of the assembly using the program metabat. This groups the reads together by alignment in predicted groups.
