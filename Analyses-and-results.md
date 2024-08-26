@@ -24,9 +24,17 @@ I evaluated the bins using the program checkM. To select which bins were of high
 The program prokka was used to annotate the bins with predicted gene functions. Many of the predicted proteins are only designated "hypothetical protein", meaning that they are not similar to any known protein, only that the sequence indicates the possible presence of a coding gene.
 
 ### Expression analysis
-Using the program htseq-count, with the settings "-i ID", "-t CDS", "--stranded=no", "--format bam", and "--order pos", the expression of the RNA transcripts were counted in both locations.
-![image](https://github.com/user-attachments/assets/b015f262-463d-431d-8ba2-eaecdbf57649)
+Using the program htseq-count, with the settings "-i ID", "-t CDS", "--stranded=no", "--format bam", and "--order pos", the expression of the RNA transcripts were counted in both locations. 
+![image](https://github.com/user-attachments/assets/08e039e8-948e-48a4-8097-20156c4dc556)
+Figure 1: Shows number of counted reads from bin 23 in the oxic environment, in blue, compared to the hypoxic environment, in orange.
 
+As can be seen in figure 1, the level of expression for most genes is higher in the hypoxic environment, except for one gene. This increase in expression holds for the other 2 of the 3 final bins, see figures 2 and 3.
+
+![image](https://github.com/user-attachments/assets/ed443c13-52f1-4344-b974-8cc7c4e544e8)
+Figure 2: Shows number of counted reads from bin 25 in the oxic environment, in blue, compared to the hypoxic environment, in orange.
+
+![image](https://github.com/user-attachments/assets/696c0149-86ae-40eb-a95b-38c62b1141c7)
+Figure e: Shows number of counted reads from bin 31 in the oxic environment, in blue, compared to the hypoxic environment, in orange.
 
 ### Phylogenetic placement
 The program phylophlan was to predict a phylogenetic placement of the bins. This prediction was run for all 12 bins of decent quality from the evaluation with the SGB.Jan21 database. The three bins that were selected for further analysis did not match anything in the database, but bin 31 was close to an SGB that was not present in the database.
