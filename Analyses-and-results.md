@@ -24,7 +24,9 @@ I evaluated the bins using the program checkM. To select which bins were of high
 The program prokka was used to annotate the bins with predicted gene functions. Many of the predicted proteins are only designated "hypothetical protein", meaning that they are not similar to any known protein, only that the sequence indicates the possible presence of a coding gene.
 
 ### Expression analysis
+Using the program htseq-count, with the settings "-i ID", "-t CDS", "--stranded=no", "--format bam", and "--order pos", the expression of the RNA transcripts were counted in both locations.
+![image](https://github.com/user-attachments/assets/b015f262-463d-431d-8ba2-eaecdbf57649)
 
 
 ### Phylogenetic placement
-The program phylophlan was to predict a phylogenetic placement of the bins. This prediction was run for all 12 bins of decent quality from the evaluation.
+The program phylophlan was to predict a phylogenetic placement of the bins. This prediction was run for all 12 bins of decent quality from the evaluation with the SGB.Jan21 database. The three bins that were selected for further analysis did not match anything in the database, but bin 31 was close to an SGB that was not present in the database.
