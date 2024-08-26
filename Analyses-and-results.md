@@ -20,4 +20,11 @@ I made bins from the final contigs of the assembly using the program metabat. Th
 ### Binning evaluation
 I evaluated the bins using the program checkM. To select which bins were of high enough quality to continue with, I used a standard for medium quality bins of completeness ≥ 50% and contamination ≤ 10%. This gave a list of 11 bins predicted to be bacterial and 1 predicted to be archaeal. Of these 12 bins, 3 of the best where selected to continue further analysis.
 
+### Functional annotation
+The program prokka was used to annotate the bins with predicted gene functions. Many of the predicted proteins are only designated "hypothetical protein", meaning that they are not similar to any known protein, only that the sequence indicates the possible presence of a coding gene.
+
+### Expression analysis
+
+
 ### Phylogenetic placement
+The program phylophlan was to predict a phylogenetic placement of the bins. This prediction was run for all 12 bins of decent quality from the evaluation.
