@@ -1,24 +1,24 @@
 ### Sequence quality check
 Pre trimming:
-I performed the quality check using the program FastQC. I ran the program on all sequences, with separate scripts for DNA and RNA. The DNA sequences were provided in trimmed form and had high overall quality with no overrepresented sequences, meaning that no further trimming was necessary. The RNA sequences had poor quality on most metrics, including many leftover adapter sequences. With this in mind I decided to trim the RNA.
+The quality check was performed using the program FastQC. The program was run on all sequences, with separate scripts for DNA and RNA. The DNA sequences were provided in trimmed form and had high overall quality with no overrepresented sequences, meaning that no further trimming was necessary. The RNA sequences had poor quality on most metrics, including many leftover adapter sequences. Considering this, the RNA was trimmed.
 
 Post trimming:
-After trimming, I performed another quality check on the RNA. The quality on all metrics was improved, and almost all adapter sequences were removed. The quality was good enough that no further trimming was necessary.
+After trimming, another quality check was performed on the RNA. The quality on all metrics was improved, and almost all adapter sequences were removed. The quality was good enough that no further trimming was necessary.
 
 ### Trimming
-I trimmed the RNA using the program trimmomatic and these settings: ILLUMINACLIP:$TRIMMOMATIC_ROOT/adapters/TruSeq3-PE.fa:2:30:10 SLIDINGWINDOW:4:30. This removed adapter sequences and used a sliding window evaluation with a width of 4 nucleotides and a quality threshold of 30. The adapters are important to remove, and I put them first as having them after another method can cause issues with identifying them.
+The RNA was trimmed using the program trimmomatic and these settings: ILLUMINACLIP:$TRIMMOMATIC_ROOT/adapters/TruSeq3-PE.fa:2:30:10 SLIDINGWINDOW:4:30. This removed adapter sequences and used a sliding window evaluation with a width of 4 nucleotides and a quality threshold of 30. The adapters are important to remove, and they were put first as having them after another method can cause issues with identifying them.
 
 ### Metagenome assembly
-I used the program megahit to assemble the metagenome and these settings: --kmin-1pass --k-min 59 --k-max 99 --k-step 10. --kmin-1pass reduces memory usage to avoid crashing. The other settings determine the kmer size.
+The program megahit was used to assemble the metagenome, and these settings: --kmin-1pass --k-min 59 --k-max 99 --k-step 10. --kmin-1pass reduces memory usage to avoid crashing. The other settings determine the kmer size.
 
 ### Assembly evaluation
-The assembly evaluation, which I performed with metaquast, showed that most contigs could not be aligned to a reference genome. The amount of the reference genomes that was aligned to contigs was around 0.153%. There was also an N50 value of 1362 bp. The low quality of these measurements is somewhat discouraging. Considering the limits of the data and the scope of the project, however, this is not entirely unexpected, and further steps will need to account for this.
+The assembly evaluation, which was performed with metaquast, showed that most contigs could not be aligned to a reference genome. The amount of the reference genomes that was aligned to contigs was around 0.153%. There was also an N50 value of 1362 bp. The low quality of these measurements is somewhat discouraging. Considering the limits of the data and the scope of the project, however, this is not entirely unexpected, and further steps will need to account for this.
 
 ### Binning
-I made bins from the final contigs of the assembly using the program metabat. This groups the reads together by alignment in predicted groups. I used standard settings.
+Bins were made from the final contigs of the assembly using the program metabat. This groups the reads together by alignment in predicted groups. Standard settings were used.
 
 ### Binning evaluation
-I evaluated the bins using the program checkM. To select which bins were of high enough quality to continue with, I used a standard for medium quality bins of completeness ≥ 50% and contamination ≤ 10%. This gave a list of 11 bins predicted to be bacterial and 1 predicted to be archaeal. Of these 12 bins, 3 of the best, 23, 25, and 31, where selected to continue further analysis.
+The bins were evalueted using the program checkM. To select which bins were of high enough quality to continue with, a standard for medium quality bins of completeness ≥ 50% and contamination ≤ 10% was used. This gave a list of 11 bins predicted to be bacterial and 1 predicted to be archaeal. Of these 12 bins, 3 of the best, 23, 25, and 31, which were all bacterial, where selected to continue further analysis.
 
 ### Functional annotation
 The program prokka was used to annotate the bins with predicted gene functions. Many of the predicted proteins are only designated "hypothetical protein", meaning that they are not similar to any known protein, only that the sequence indicates the possible presence of a coding gene.
